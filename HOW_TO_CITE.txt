@@ -1,0 +1,78 @@
+HOW TO CITE FLATT PACK
+======================
+
+Thank you for using FLatt Pack. If it helped your research, please cite the
+work you relied on. Citations help to justify its continued development.
+
+
+WHAT TO CITE
+------------
+
+If you used FLatt Pack for any lattice:
+    cite [1].
+
+If you used a cell from the 'Cell generator', or downloaded one from
+www.ianmaskery.com/amlatt:
+    cite [2] for the cell, and [1] if you also used FLatt Pack.
+
+
+EXAMPLE TEXT FOR YOUR METHODS SECTION
+-------------------------------------
+
+Please give the version of FLatt Pack you used, so that others can reproduce
+your work. Change the details below to match your own design.
+
+Inbuilt cell type:
+
+    Network gyroid lattices with a cell size of 5 mm and a volume fraction of
+    0.2 were designed using FLatt Pack v5.2 [1].
+
+Cell generator:
+
+    The lattice cell was taken from the random surface-based cellular
+    structures (RSCS) library [2] using the cell generator in FLatt Pack
+    v5.2 [1].
+
+
+REFERENCES
+----------
+
+[1] I. Maskery, L. A. Parry, D. Padrão, R. J. M. Hague and I. A. Ashcroft,
+    "FLatt Pack: A research-focussed lattice design program",
+    Additive Manufacturing 49 (2022) 102510.
+    https://doi.org/10.1016/j.addma.2021.102510
+
+[2] I. Maskery and L. Parry,
+    "Random surface-based cellular structures (RSCS): 428 manufacturable unit
+    cells with equations and elastic properties",
+    Mendeley Data, V1 (2026).
+    https://doi.org/10.17632/jhzrrmm7h3.1
+
+
+BIBTEX
+------
+
+@article{Maskery2022FLattPack,
+  author  = {Maskery, I. and Parry, L. A. and Padr{\~a}o, D. and Hague, R. J. M. and Ashcroft, I. A.},
+  title   = {{FLatt Pack}: A research-focussed lattice design program},
+  journal = {Additive Manufacturing},
+  volume  = {49},
+  pages   = {102510},
+  year    = {2022},
+  doi     = {10.1016/j.addma.2021.102510}
+}
+
+@misc{Maskery2026RSCSdata,
+  author       = {Maskery, I. and Parry, L.},
+  title        = {Random surface-based cellular structures ({RSCS}): 428 manufacturable unit cells with equations and elastic properties},
+  howpublished = {Mendeley Data, V1},
+  year         = {2026},
+  doi          = {10.17632/jhzrrmm7h3.1}
+}
+
+
+CONTACT
+-------
+
+Ian Maskery, University of Nottingham
+https://www.ianmaskery.com/

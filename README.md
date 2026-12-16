@@ -1,6 +1,6 @@
-# FLatt Pack (the Functional Lattice Package)
+# FLatt Pack: free TPMS, gyroid and strut lattice generator
 
-**Free lattice design software for additive manufacturing research.**  FLatt Pack generates surface-based (TPMS), strut and honeycomb lattices in cuboids, cylinders, spheroids or any shape imported as an STL file, with uniform, graded or map-based volume fractions, and exports them as STL files for printing or as voxel and Abaqus FE meshes for analysis.
+**FLatt Pack (the Functional Lattice Package) is free lattice design software for additive manufacturing (3D printing) research.**  It generates gyroid, diamond and other triply periodic minimal surface (TPMS) lattices, as well as strut and honeycomb lattices, with uniform or functionally graded volume fraction.  Fill a cuboid, cylinder, spheroid or your own STL shape, then export an STL file for printing or a mesh for finite element analysis (FEA) in Abaqus.
 
 ## ⬇ [Download FLatt Pack (latest version, Windows installer)](https://github.com/ian27ax/FLatt_Pack_dist/releases/latest/download/FLatt_Pack_Installer.exe)
 This link always gives the newest version.  Release notes and earlier versions are on the [Releases page](https://github.com/ian27ax/FLatt_Pack_dist/releases).
@@ -21,12 +21,19 @@ This link always gives the newest version.  Release notes and earlier versions a
 ### Features
 
 * 23 inbuilt cell types: network and matrix (sheet) TPMS cells such as gyroid, diamond, primitive and IWP, plus strut and honeycomb cells.
-* A cell generator offering a library of 428 further surface-based cells, chosen by volume fraction and anisotropy.
+* A cell generator offering a library of 428 further surface-based cells (159 distinct types), chosen by volume fraction and anisotropy.  These cells are also available as an [open dataset](#open-dataset-the-cell-generator-library).
 * Lattices in a cuboid, cylinder, spheroid, or any shape imported as an STL file.
 * Uniform volume fraction, built-in grading functions or an imported volume fraction map (.bmp or .mat).
 * Optional solid or side skins.
 * 3D previews of cells, volume fraction and the finished lattice, with surface-to-volume and elastic modulus estimates for each cell.
 * Outputs: STL (with optional triangle reduction), Abaqus input files, VTK, Matlab arrays and bitmap slice stacks.
+
+### Open dataset: the cell generator library
+
+The 428 cells in the cell generator are published as an open dataset, **Random surface-based cellular structures (RSCS)**, under a CC BY 4.0 licence.  You can use it with or without FLatt Pack.  For each cell it includes the surface equation, volume fraction, symmetry, homogenised stiffness tensor, elastic properties and a watertight STL file.  Matlab and Python code is also included.
+
+* **[Download the dataset from Mendeley Data](https://doi.org/10.17632/jhzrrmm7h3.1)**
+* [Explore the cell types in the online viewer](https://www.ianmaskery.com/amlatt)
 
 ### Please read these notes on installation and use
 
@@ -43,6 +50,12 @@ This link always gives the newest version.  Release notes and earlier versions a
 If FLatt Pack helps your research, please cite:
 
 I. Maskery, L. A. Parry, D. Padrão, R. J. M. Hague and I. A. Ashcroft, "FLatt Pack: A research-focussed lattice design program", *Additive Manufacturing* **49** (2022) 102510. [doi:10.1016/j.addma.2021.102510](https://doi.org/10.1016/j.addma.2021.102510)
+
+If you used a cell from the cell generator, please also cite the cell library:
+
+I. Maskery and L. Parry, "Random surface-based cellular structures (RSCS): 428 manufacturable unit cells with equations and elastic properties", Mendeley Data, V1 (2026). [doi:10.17632/jhzrrmm7h3.1](https://doi.org/10.17632/jhzrrmm7h3.1)
+
+See [HOW_TO_CITE.txt](HOW_TO_CITE.txt) for example text for your methods section and BibTeX entries.
 
 ### Contact
 
