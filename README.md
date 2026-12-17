@@ -2,6 +2,8 @@
 
 **FLatt Pack (the Functional Lattice Package) is free lattice design software for additive manufacturing (3D printing) research.**  It generates gyroid, diamond and other triply periodic minimal surface (TPMS) lattices, as well as strut and honeycomb lattices, with uniform or functionally graded volume fraction.  Fill a cuboid, cylinder, spheroid or your own STL shape, then export an STL file for printing or a mesh for finite element analysis (FEA) in Abaqus.
 
+FLatt Pack is free for non-commercial use.  Files you create with it may be shared freely, but only for non-commercial purposes.
+
 ## ⬇ [Download FLatt Pack (latest version, Windows installer)](https://github.com/ian27ax/FLatt_Pack_dist/releases/latest/download/FLatt_Pack_Installer.exe)
 This link always gives the newest version.  Release notes and earlier versions are on the [Releases page](https://github.com/ian27ax/FLatt_Pack_dist/releases).
 
