@@ -5,7 +5,7 @@
 FLatt Pack is free for non-commercial use.  Files you create with it may be shared freely, but only for non-commercial purposes.
 
 ## ⬇ [Download FLatt Pack (latest version, Windows installer)](https://github.com/ian27ax/FLatt_Pack_dist/releases/latest/download/FLatt_Pack_Installer.exe)
-This link always gives the newest version.  Release notes and earlier versions are on the [Releases page](https://github.com/ian27ax/FLatt_Pack_dist/releases).
+This link always gives the newest version.  Release notes and earlier versions are on the [Releases page](https://github.com/ian27ax/FLatt_Pack_dist/releases).  Screenshots and more information are on the [FLatt Pack web page](https://www.ianmaskery.com/flatt-pack).
 
 * **Current version:** 5.2
 * **Last update:** 2nd December 2026
